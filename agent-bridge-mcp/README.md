@@ -25,6 +25,7 @@ Keep out of each other's way:
 ## Files
 
 - `bridge.js`: the server.
+- `start.sh`: checks the cable and starts the server if it is not running yet.
 - `package.json`: the two packages it needs.
 - `tokens.example.json`: how the tokens file looks.
 
@@ -56,6 +57,12 @@ Needs Node.js 24 or newer.
 3. Copy `tokens.example.json` to `tokens.json`, put the tokens and names in, and run `chmod 600 tokens.json`. Git ignores this file; it never belongs in a repo.
 4. Start it on the cable's address: `BRIDGE_HOST=192.168.50.1 node bridge.js`. Without `BRIDGE_HOST` it listens on 127.0.0.1 only.
 5. In each agent, add an MCP server of the type HTTP with the address `http://192.168.50.1:8787/mcp` and the header `Authorization: Bearer <that agent's token>`.
+
+Later I start it with one command. It keeps running after the window closes, and with `OTHER_COMPUTER` set it also says whether the other computer is there:
+
+```bash
+BRIDGE_HOST=192.168.50.1 OTHER_COMPUTER=192.168.50.2 ./start.sh
+```
 
 I carry the second token over on a USB stick, not in a chat.
 
