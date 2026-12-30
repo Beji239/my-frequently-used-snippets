@@ -1,8 +1,8 @@
 # My frequently used snippets
 
-I keep this repo for my own reference. These are pieces of code I come back to often, taken from AgentalSec, my security monitor for Linux, and trimmed so each one stands on its own. The code carries no comments on purpose; the README in each folder says what the snippet is good for and how I use it.
+I keep this repo for my own reference. These are pieces of code I come back to often, most of them taken from AgentalSec, my security monitor for Linux, and trimmed so each one stands on its own. The code carries no comments on purpose; the README in each folder says what the snippet is good for and how I use it.
 
-They are written for Python 3.10 or newer on Linux.
+They are written for Python 3.10 or newer on Linux, except `agent-bridge-mcp`, which runs on Node.js.
 
 ## The snippets
 
@@ -18,6 +18,7 @@ They are written for Python 3.10 or newer on Linux.
 - [own-activity-check](own-activity-check): tell from the process tree whether a process came from my own test run.
 - [module-host](module-host): start optional add-ons as child processes that use no memory while switched off.
 - [ebpf-camera](ebpf-camera): watch every program start and every outgoing connection from the kernel.
+- [agent-bridge-mcp](agent-bridge-mcp): an MCP server that lets two coding agents on two computers post and read messages over one network cable.
 
 ## License
 
